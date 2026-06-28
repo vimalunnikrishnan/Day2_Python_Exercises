@@ -1,0 +1,6 @@
+Name: Vimal
+Age: 22
+Course: BCA
+College: Bharathiar University
+Python is my favorite programming language.
+I want to become a Backend Python Developer.
